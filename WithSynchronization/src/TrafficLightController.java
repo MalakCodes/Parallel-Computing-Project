@@ -1,4 +1,3 @@
-
 public class TrafficLightController {
 
     // Shared resources

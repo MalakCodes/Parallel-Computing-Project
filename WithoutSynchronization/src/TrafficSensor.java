@@ -1,4 +1,3 @@
-
 public class TrafficSensor implements Runnable {
 
     private final String direction;
